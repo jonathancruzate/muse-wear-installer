@@ -65,3 +65,7 @@ Legacy mipmaps + round + adaptive icon (background #F0F2F5, foreground at
 approved art; build guards + apksigner passed. APK:
 app/build/MuseWearInstaller-v1.0.1.apk, SHA-256 `0767fc76231f26e544a39fbf79c64a2d879ba21204df13d20bd594befdd872b1`. Not installed by
 this handling; ready to install.
+
+## Install with Muse
+
+Give your Muse this prompt: Install Muse Wear Installer from https://github.com/jonathancruzate/muse-wear-installer, read the README, set it up for me, and show me how to use it.
